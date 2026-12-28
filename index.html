@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURA Coffee Store | المنيو</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#2f3319;--wood:#2a170b;--gold:#d8a752;--cream:#f8e8c4}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--olive);color:var(--cream);font-family:Tajawal,sans-serif}
+[lang=en]{font-family:'Cormorant Garamond',serif;direction:ltr;unicode-bidi:isolate}
+header{text-align:center;padding:48px 16px 32px;background:linear-gradient(#2a170bcc,#2a170bee),url(images/shelves.jpg) center/cover;border-bottom:2px solid var(--gold)}
+header img{width:170px;border-radius:50%;box-shadow:0 0 45px #ffb04799}
+header p{margin-top:20px;font-size:1.8rem;color:var(--gold)}
+nav{position:sticky;top:0;display:flex;gap:8px;overflow-x:auto;padding:12px;background:var(--wood);z-index:2}
+nav a{white-space:nowrap;color:var(--cream);text-decoration:none;border:1px solid var(--gold);border-radius:30px;padding:6px 16px}
+nav a:hover,nav a:focus-visible{background:var(--gold);color:var(--wood)}
+main{max-width:680px;margin:auto;padding:0 18px}
+section{padding-top:48px;scroll-margin-top:40px}
+h2{text-align:center;color:var(--gold);font-size:1.8rem}
+h2 span{display:block;font-size:1.4rem}
+.note{text-align:center;font-size:.85rem;opacity:.8;margin-top:6px}
+ul{list-style:none;margin-top:14px}
+li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #d8a75240}
+li div span{display:block;font-size:1.05rem;opacity:.75;text-align:right}
+li div{font-size:1.1rem;font-weight:500}
+li b{color:var(--gold);white-space:nowrap;direction:ltr;font-size:1.15rem}
+footer{text-align:center;margin-top:56px;background:var(--wood);padding-bottom:24px}
+footer img{width:100%;max-height:360px;object-fit:cover;margin-bottom:20px}
+main{max-width:1050px}
+section{display:grid;grid-template-columns:1fr;column-gap:32px;align-items:start}
+.photo{width:100%;height:auto;border:2px solid var(--gold);border-radius:18px;margin-top:18px}
+@media(min-width:760px){section{grid-template-columns:1fr 420px}section h2{grid-column:1/-1}.list{grid-column:1;grid-row:2}.photo{grid-column:2;grid-row:2;position:sticky;top:80px}section.full{grid-template-columns:1fr}}
+body{background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#12140ad9,#12140ae6),url(images/bg.jpg) center/cover}
+header{padding-block:70px 48px;background:linear-gradient(#12140a99,#12140aee),url(images/newyear.PNG) center/cover}
+section{padding-top:56px}
+.list ul{background:#1b1e0fd9;border:1px solid #d8a75255;border-radius:18px;padding:4px 16px}
+.list li:last-child{border:0}
+.two li{display:grid;grid-template-columns:1fr 56px 56px;text-align:center}
+.two li div{text-align:right}
+.two .head{color:var(--gold);border-bottom:2px solid var(--gold)}
+.two .head div{font-size:.9rem}
+.two .head b span{display:block;font-size:.8rem}
+footer img{max-width:700px;display:block;margin-inline:auto;height:auto;max-height:none}
+</style>
+<style>
+nav a:first-child{margin-inline-start:auto}
+nav a:last-child{margin-inline-end:auto}
+</style>  
+<style>
+header{position:relative;z-index:0;max-width:900px;margin:16px auto;padding-block:24px !important;border-radius:18px;overflow:hidden;background:none !important}
+header::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(#12140a66,#12140ab3),url("images/newyear.PNG") center/cover;
+  animation:zoom 8s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.06)}}
+</style>
+</head>
+<body>
+  <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:24px;background:linear-gradient(#12140acc,#12140af2),url(images/shelves.jpg) center/cover">
+  <img src="images/logo.png" alt="AURA" style="width:170px;border-radius:50%">
+  <h1 style="color:#d8a752">:Welcome to AURA</h1>
+  <p style="max-width:420px;line-height:1.9">
+
+مكان اتعمل بحب، عشان كل فنجان يكون له حكاية، وكل لحظة تكون تجربة مميزة.
+
+نتمنى لكم وقت مليان دفء ومذاق جميل. 
+
+AURA - Good coffee, Good energy and Your daily escape..</p>
+  <a href="#s1" style="background:#d8a752;color:#2a170b;padding:12px 32px;border-radius:30px;text-decoration:none;font-weight:700">تصفّح المنيو</a>
+</div>
+<header>
+<div style="position:relative;width:260px;height:260px;margin:auto">
+  <svg viewBox="0 0 260 260" style="direction:ltr">
+    <path id="ring" fill="none" d="M25,130 a105,105 0 1,1 210,0 a105,105 0 1,1 -210,0"/>
+    <text fill="#d8a752" font-size="26" font-weight="700">
+      <textPath href="#ring" textLength="650">✨ Happy New Year ✨ 2027 ✨</textPath>
+    </text>
+  </svg>
+  <img src="images/logo.png" alt="AURA Coffee Store" style="position:absolute;top:45px;left:45px">
+</div>  <p>المنيو <span lang="en">Menu</span></p>
+</header>
+<nav>
+  <a href="#s1">الشاي والقهوة</a>
+  <a href="#s2">الإسبريسو</a>
+  <a href="#s3">القهوة الساخنة</a>
+  <a href="#s4">السحلب والهوت شوكليت</a>
+  <a href="#s5">القهوة المثلجة</a>
+  <a href="#s6">الفرابيه</a>
+  <a href="#s7">العصائر والسموزي</a>
+  <a href="#s8">الموهيتو</a>
+  <a href="#s9">الميلك شيك والغازية</a>
+  <a href="#s10">الحلويات</a>
+</nav>
+<main>
+  <p>Welcome to AURA, where every moment matters.
+<!-- ========== الشاي والقهوة ========== -->
+<section id="s1">
+  <h2>الشاي والقهوة<span lang="en">Tea & Coffee</span></h2>
+  <img class="photo" src="images/tea.jpg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>شاي<span lang="en">Tea</span></div><b>25</b></li>
+    <li><div>ينسون<span lang="en">Anise</span></div><b>25</b></li>
+    <li><div>نعناع<span lang="en">Mint</span></div><b>25</b></li>
+    <li><div>شاي أخضر<span lang="en">Green Tea</span></div><b>30</b></li>
+    <li><div>شاي فليفر<span lang="en">Flavored Tea</span></div><b>40</b></li>
+    <li><div>قهوة سبيشيال<span lang="en">Special Coffee</span></div><b>45</b></li>
+    <li><div>قهوة أورا<span lang="en">Aura Coffee</span></div><b>55</b></li>
+    <li><div>قهوة (كولومبي، هندي، يمني، برازيلي، حبشي، نيكاراجوا)<span lang="en">Coffee (Colombian, Indian, Yemeni, Brazilian, Ethiopian, Nicaraguan)</span></div><b>65</b></li>
+  </ul>
+  <!-- أصناف السعرين -->
+  <ul class="two">
+    <li class="head"><div></div><b>سنجل<span lang="en">Single</span></b><b>دوبل<span lang="en">Double</span></b></li>
+    <li><div>قهوة فرنساوي<span lang="en">French Coffee</span></div><b>60</b><b>70</b></li>
+    <li><div>قهوة بندق<span lang="en">Hazelnut Coffee</span></div><b>65</b><b>75</b></li>
+    <li><div>قهوة نوتيلا<span lang="en">Nutella Coffee</span></div><b>70</b><b>80</b></li>
+    <li><div>قهوة تورينو<span lang="en">Torino Coffee</span></div><b>60</b><b>70</b></li>
+    <li><div>قهوة جريك<span lang="en">Greek Coffee</span></div><b>60</b><b>70</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== الإسبريسو ========== -->
+<section id="s2">
+  <h2>الإسبريسو<span lang="en">Espresso</span></h2>
+  <img class="photo" src="images/espresso.jpg" alt="">
+  <div class="list">
+  <!-- أصناف السعرين -->
+  <ul class="two">
+    <li class="head"><div></div><b>سنجل<span lang="en">Single</span></b><b>دوبل<span lang="en">Double</span></b></li>
+    <li><div>إسبريسو<span lang="en">Espresso</span></div><b>55</b><b>70</b></li>
+    <li><div>ميكاتو<span lang="en">Macchiato</span></div><b>65</b><b>80</b></li>
+    <li><div>إسبريسو أفوجادو<span lang="en">Affogato</span></div><b>80</b><b>95</b></li>
+    <li><div>إسبريسو ترستينر<span lang="en">Espresso Tristiner</span></div><b>80</b><b>95</b></li>
+    <li><div>إسبريسو رومانو<span lang="en">Espresso Romano</span></div><b>80</b><b>95</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== القهوة الساخنة ========== -->
+<section id="s3">
+  <h2>القهوة الساخنة<span lang="en">Hot Coffee</span></h2>
+  <img class="photo" src="images/hot.jpg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>لاتيه<span lang="en">Latte</span></div><b>90</b></li>
+    <li><div>كابتشينو<span lang="en">Cappuccino</span></div><b>100</b></li>
+    <li><div>كورتادو<span lang="en">Cortado</span></div><b>85</b></li>
+    <li><div>فلات وايت<span lang="en">Flat White</span></div><b>110</b></li>
+    <li><div>وايت موكا<span lang="en">White Mocha</span></div><b>95</b></li>
+    <li><div>دارك موكا<span lang="en">Dark Mocha</span></div><b>95</b></li>
+    <li><div>موكا نوتيلا<span lang="en">Nutella Mocha</span></div><b>105</b></li>
+    <li><div>أمريكانو<span lang="en">Americano</span></div><b>90</b></li>
+    <li><div>أمريكان كوفي<span lang="en">American Coffee</span></div><b>90</b></li>
+    <li><div>هامر هيد<span lang="en">Hammerhead</span></div><b>125</b></li>
+  </ul>
+  <!-- أصناف السعرين -->
+  <ul class="two">
+    <li class="head"><div></div><b>سنجل<span lang="en">Single</span></b><b>دوبل<span lang="en">Double</span></b></li>
+    <li><div>سبانيش لاتيه<span lang="en">Spanish Latte</span></div><b>90</b><b>105</b></li>
+    <li><div>سولتد كراميل لاتيه<span lang="en">Salted Caramel Latte</span></div><b>90</b><b>105</b></li>
+    <li><div>كراميل ميكاتو<span lang="en">Caramel Macchiato</span></div><b>90</b><b>105</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== السحلب والهوت شوكليت ========== -->
+<section id="s4">
+  <h2>السحلب والهوت شوكليت<span lang="en">Sahlab & Hot Chocolate</span></h2>
+  <img class="photo" src="images/hot chocolate.jpeg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>سحلب كلاسيك<span lang="en">Classic Sahlab</span></div><b>65</b></li>
+    <li><div>سحلب نوتيلا<span lang="en">Nutella Sahlab</span></div><b>80</b></li>
+    <li><div>سحلب فواكه ومكسرات<span lang="en">Fruit & Nut Sahlab</span></div><b>90</b></li>
+    <li><div>هوت شوكليت<span lang="en">Hot Chocolate</span></div><b>75</b></li>
+    <li><div>هوت شوكليت نوتيلا<span lang="en">Nutella Hot Chocolate</span></div><b>95</b></li>
+    <li><div>هوت شوكليت مارشميلو<span lang="en">Marshmallow Hot Chocolate</span></div><b>95</b></li>
+    <li><div>هوت شوكليت إسبريسو<span lang="en">Espresso Hot Chocolate</span></div><b>90</b></li>
+    <li><div>هوت شوكليت سيجنتشر<span lang="en">Signature Hot Chocolate</span></div><b>115</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== القهوة المثلجة ========== -->
+<section id="s5">
+  <h2>القهوة المثلجة<span lang="en">Iced Coffee</span></h2>
+  <div class="photos">
+    <img class="photo" src="images/iced.jpg" alt="">
+    <img class="photo" src="images/matcha.jpg" alt="">
+  </div>
+  <div class="list">
+  <ul>
+    <li><div>آيس لاتيه<span lang="en">Iced Latte</span></div><b>90</b></li>
+    <li><div>آيس موكا<span lang="en">Iced Mocha</span></div><b>95</b></li>
+    <li><div>آيس وايت موكا<span lang="en">Iced White Mocha</span></div><b>95</b></li>
+    <li><div>آيس سبانيش لاتيه<span lang="en">Iced Spanish Latte</span></div><b>100</b></li>
+    <li><div>آيس بيستاشيو لاتيه<span lang="en">Iced Pistachio Latte</span></div><b>110</b></li>
+    <li><div>آيس سولتد كراميل<span lang="en">Iced Salted Caramel</span></div><b>105</b></li>
+    <li><div>آيس كراميل ميكاتو<span lang="en">Iced Caramel Macchiato</span></div><b>105</b></li>
+    <li><div>آيس أمريكانو<span lang="en">Iced Americano</span></div><b>95</b></li>
+    <li><div>آيس كابتشينو<span lang="en">Iced Cappuccino</span></div><b>100</b></li>
+    <li><div>آيس تيراميسو لاتيه<span lang="en">Iced Tiramisu Latte</span></div><b>115</b></li>
+    <li><div>آيس سينابون رول<span lang="en">Iced Cinnamon Roll</span></div><b>115</b></li>
+    <li><div>آيس شوكليت<span lang="en">Iced Chocolate</span></div><b>95</b></li>
+    <li><div>آيس شوكليت فيريرو روشيه<span lang="en">Iced Ferrero Rocher Chocolate</span></div><b>115</b></li>
+    <li><div>آيس لاتيه كيندر<span lang="en">Iced Kinder Latte</span></div><b>110</b></li>
+    <li><div>آيس وايت شوكليت<span lang="en">Iced White Chocolate</span></div><b>105</b></li>
+    <li><div>آيس لاتيه لوتس<span lang="en">Iced Lotus Latte</span></div><b>110</b></li>
+    <li><div>آيس ماتشا<span lang="en">Iced Matcha</span></div><b>130</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== الفرابيه ========== -->
+<section id="s6">
+  <h2>الفرابيه<span lang="en">Frappé</span></h2>
+    <img class="photo" src="images/frappe.jpeg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>كلاسيك<span lang="en">Classic</span></div><b>115</b></li>
+    <li><div>كراميل<span lang="en">Caramel</span></div><b>125</b></li>
+    <li><div>سولتد كراميل<span lang="en">Salted Caramel</span></div><b>125</b></li>
+    <li><div>موكا<span lang="en">Mocha</span></div><b>125</b></li>
+    <li><div>وايت موكا<span lang="en">White Mocha</span></div><b>125</b></li>
+    <li><div>براونيز<span lang="en">Brownie</span></div><b>130</b></li>
+    <li><div>كوكيز<span lang="en">Cookies</span></div><b>130</b></li>
+    <li><div>ستيكي<span lang="en">Sticky</span></div><b>130</b></li>
+    <li><div>كيندر<span lang="en">Kinder</span></div><b>130</b></li>
+    <li><div>مارشميلو<span lang="en">Marshmallow</span></div><b>130</b></li>
+    <li><div>أوريو<span lang="en">Oreo</span></div><b>135</b></li>
+    <li><div>نوتيلا<span lang="en">Nutella</span></div><b>135</b></li>
+    <li><div>لوتس<span lang="en">Lotus</span></div><b>135</b></li>
+    <li><div>بيستاشيو<span lang="en">Pistachio</span></div><b>135</b></li>
+    <li><div>فيريرو روشيه<span lang="en">Ferrero Rocher</span></div><b>135</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== العصائر والسموزي ========== -->
+<section id="s7">
+  <h2>العصائر والسموزي<span lang="en">Juices & Smoothies</span></h2>
+          <img class="photo" src="images/mango smothie.jpeg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>مانجو<span lang="en">Mango</span></div><b>85</b></li>
+    <li><div>فراولة<span lang="en">Strawberry</span></div><b>70</b></li>
+    <li><div>بطيخ<span lang="en">Watermelon</span></div><b>70</b></li>
+    <li><div>رمان<span lang="en">Pomegranate</span></div><b>70</b></li>
+    <li><div>جوافة<span lang="en">Guava</span></div><b>65</b></li>
+    <li><div>موز<span lang="en">Banana</span></div><b>65</b></li>
+    <li><div>بلح<span lang="en">Dates</span></div><b>80</b></li>
+    <li><div>برتقال<span lang="en">Orange</span></div><b>65</b></li>
+    <li><div>أفوكادو<span lang="en">Avocado</span></div><b>90</b></li>
+    <li><div>كيوي<span lang="en">Kiwi</span></div><b>75</b></li>
+    <li><div>خوخ<span lang="en">Peach</span></div><b>70</b></li>
+    <li><div>أناناس<span lang="en">Pineapple</span></div><b>70</b></li>
+    <li><div>ليمون<span lang="en">Lemon</span></div><b>55</b></li>
+    <li><div>ليمون نعناع<span lang="en">Lemon Mint</span></div><b>60</b></li>
+    <li><div>سموزي بلوبيري<span lang="en">Blueberry Smoothie</span></div><b>90</b></li>
+    <li><div>سموزي باشون فروت<span lang="en">Passion Fruit Smoothie</span></div><b>90</b></li>
+    <li><div>سموزي أناناس<span lang="en">Pineapple Smoothie</span></div><b>90</b></li>
+    <li><div>سموزي برتقال<span lang="en">Orange Smoothie</span></div><b>85</b></li>
+    <li><div>سموزي فراولة<span lang="en">Strawberry Smoothie</span></div><b>95</b></li>
+    <li><div>سموزي مانجا<span lang="en">Mango Smoothie</span></div><b>100</b></li>
+    <li><div>سموزي كيوي<span lang="en">Kiwi Smoothie</span></div><b>100</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== الموهيتو ========== -->
+<section id="s8">
+  <h2>الموهيتو<span lang="en">Mojito</span></h2>
+        <img class="photo" src="images/mohito.jpeg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>كلاسيك<span lang="en">Classic</span></div><b>75</b></li>
+    <li><div>باشون فروت<span lang="en">Passion Fruit</span></div><b>85</b></li>
+    <li><div>فراولة<span lang="en">Strawberry</span></div><b>85</b></li>
+    <li><div>إلكتريك ليمون<span lang="en">Electric Lemon</span></div><b>85</b></li>
+    <li><div>بلوبيري<span lang="en">Blueberry</span></div><b>90</b></li>
+    <li><div>كيوي<span lang="en">Kiwi</span></div><b>90</b></li>
+    <li><div>خوخ<span lang="en">Peach</span></div><b>90</b></li>
+    <li><div>كاندي<span lang="en">Candy</span></div><b>95</b></li>
+    <li><div>بلو كوراساو<span lang="en">Blue Curaçao</span></div><b>95</b></li>
+    <li><div>بينا كولادا<span lang="en">Piña Colada</span></div><b>95</b></li>
+    <li><div>شيري كولا<span lang="en">Cherry Cola</span></div><b>100</b></li>
+    <li><div>سكاي<span lang="en">Sky</span></div><b>100</b></li>
+    <li><div>مكس بوسيدون<span lang="en">Poseidon Mix</span></div><b>100</b></li>
+    <li><div>باترفلاي<span lang="en">Butterfly</span></div><b>100</b></li>
+    <li><div>يونيكورن<span lang="en">Unicorn</span></div><b>100</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== الميلك شيك والغازية ========== -->
+<section id="s9">
+  <h2>الميلك شيك والغازية<span lang="en">Milkshake & Soft Drinks</span></h2>
+  <img class="photo" src="images/milk.jpeg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>ميلك شيك فانيليا<span lang="en">Vanilla Milkshake</span></div><b>95</b></li>
+    <li><div>ميلك شيك شوكليت<span lang="en">Chocolate Milkshake</span></div><b>95</b></li>
+    <li><div>ميلك شيك مانجو<span lang="en">Mango Milkshake</span></div><b>100</b></li>
+    <li><div>ميلك شيك لوتس<span lang="en">Lotus Milkshake</span></div><b>100</b></li>
+    <li><div>ميلك شيك أوريو<span lang="en">Oreo Milkshake</span></div><b>100</b></li>
+    <li><div>ميلك شيك بلوبيري<span lang="en">Blueberry Milkshake</span></div><b>100</b></li>
+    <li><div>ميلك شيك فراولة<span lang="en">Strawberry Milkshake</span></div><b>100</b></li>
+    <li><div>ميلك شيك نوتيلا<span lang="en">Nutella Milkshake</span></div><b>105</b></li>
+    <li><div>ميلك شيك مالتيزرز<span lang="en">Maltesers Milkshake</span></div><b>110</b></li>
+    <li><div>بيبسي دايت<span lang="en">Diet Pepsi</span></div><b>45</b></li>
+    <li><div>سفن أب<span lang="en">7Up</span></div><b>45</b></li>
+    <li><div>كوكاكولا زيرو<span lang="en">Coke Zero</span></div><b>45</b></li>
+    <li><div>شويبس<span lang="en">Schweppes</span></div><b>45</b></li>
+    <li><div>ريد بول<span lang="en">Red Bull</span></div><b>95</b></li>
+    <li><div>مياه صغيرة<span lang="en">Small Water</span></div><b>15</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== الحلويات ========== -->
+<section id="s10">
+  <h2>الحلويات<span lang="en">Desserts</span></h2>
+  <img class="photo" src="images/desserts.jpg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>كوكيز<span lang="en">Cookies</span></div><b>90</b></li>
+    <li><div>براونيز<span lang="en">Brownies</span></div><b>70</b></li>
+    <li><div>مولتن<span lang="en">Molten Cake</span></div><b>65</b></li>
+  </ul>
+  </div>
+</section>
+</main>
+<div style="text-align:center;padding:40px 16px;line-height:2">
+  <h2 style="color:#d8a752">تابعنا وزورنا <span lang="en">Visit Us</span></h2>
+  <p>مواعيدنا: يوميا من 8 صباحا حتي 12 صباحا</p>
+  <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+    <a href="https://instagram.com/aura_cafe.alex" style="color:#d8a752;border:1px solid #d8a752;border-radius:30px;padding:6px 18px;text-decoration:none">Instagram</a>
+    <a href="https://wa.me/201200876026" style="color:#d8a752;border:1px solid #d8a752;border-radius:30px;padding:6px 18px;text-decoration:none">WhatsApp</a>
+    <a href="LOCATION_LINK" style="color:#d8a752;border:1px solid #d8a752;border-radius:30px;padding:6px 18px;text-decoration:none">https://maps.app.goo.gl/oPyn9M6T1vxQZ5NAA?g_st=ic</a>
+  </p>
+</div>
+<footer>
+  <p lang="en">AURA Coffee Store · Alexandria · Est. 2026</p>
+</footer>
+</body>
+</html>
