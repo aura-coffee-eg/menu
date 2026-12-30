@@ -57,6 +57,12 @@ header::before{content:"";position:absolute;inset:0;z-index:-1;
   animation:zoom 8s ease-in-out infinite alternate}
 @keyframes zoom{to{transform:scale(1.06)}}
 </style>
+<style>
+  .list ul{
+    background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(216,167,82,.12)14px 15px),
+  #1b1e0fd9 !important;
+  }
+</style>
 </head>
 <body>
   <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:24px;background:linear-gradient(#12140acc,#12140af2),url(images/shelves.jpg) center/cover">
@@ -83,9 +89,9 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
 </div>  <p>المنيو <span lang="en">Menu</span></p>
 </header>
 <nav>
-  <a href="#s1">الشاي والقهوة</a>
-  <a href="#s2">الإسبريسو</a>
+  <a href="#s1">المشروبات الساخنة</a>
   <a href="#s3">القهوة الساخنة</a>
+    <a href="#s2">الإسبريسو</a>
   <a href="#s4">السحلب والهوت شوكليت</a>
   <a href="#s5">القهوة المثلجة</a>
   <a href="#s6">الفرابيه</a>
@@ -96,32 +102,56 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
 </nav>
 <main>
   <p>Welcome to AURA, where every moment matters.
-<!-- ========== الشاي والقهوة ========== -->
+<!-- ========== المشروبات الساخنة ========== -->
 <section id="s1">
-  <h2>الشاي والقهوة<span lang="en">Tea & Coffee</span></h2>
+    <h2>المشروبات الساخنة<span lang="en">Hot drinks</span></h2>
   <img class="photo" src="images/tea.jpg" alt="">
   <div class="list">
   <ul>
     <li><div>شاي<span lang="en">Tea</span></div><b>25</b></li>
-    <li><div>ينسون<span lang="en">Anise</span></div><b>25</b></li>
-    <li><div>نعناع<span lang="en">Mint</span></div><b>25</b></li>
-    <li><div>شاي أخضر<span lang="en">Green Tea</span></div><b>30</b></li>
-    <li><div>شاي فليفر<span lang="en">Flavored Tea</span></div><b>40</b></li>
-    <li><div>قهوة سبيشيال<span lang="en">Special Coffee</span></div><b>45</b></li>
-    <li><div>قهوة أورا<span lang="en">Aura Coffee</span></div><b>55</b></li>
-    <li><div>قهوة (كولومبي، هندي، يمني، برازيلي، حبشي، نيكاراجوا)<span lang="en">Coffee (Colombian, Indian, Yemeni, Brazilian, Ethiopian, Nicaraguan)</span></div><b>65</b></li>
+    <li><div> شاي حليب<span lang="en">Tea with milk</span></div><b>50</b></li>
+        <li><div>شاي فليفر<span lang="en">Flavored Tea</span></div><b>35</b></li>
+    <li><div>اعشاب<span lang="en">herbs</span></div><b>30</b></li>
+  </ul>
+</section>
+
+<!-- ========== القهوة الساخنة ========== -->
+<section id="s3">
+  <h2>القهوة الساخنة<span lang="en">Hot Coffee</span></h2>
+    <img class="photo" src="images/hot.jpg" alt="">
+  <div class="list">
+  <ul>
+    <li><div>لاتيه<span lang="en">Latte</span></div><b>90</b></li>
+    <li><div>كابتشينو<span lang="en">Cappuccino</span></div><b>100</b></li>
+    <li><div>نسكافيه<span lang="en">Instant coffee</span></div><b>85</b></li>
+    <li><div>كورتادو<span lang="en">Cortado</span></div><b>85</b></li>
+    <li><div>سبانيش لاتيه<span lang="en">Spanish Latte</span></div><b>95</b></b></li>
+     <li><div>سولتد كراميل لاتيه<span lang="en">Salted Caramel Latte</span></div><b>95</b></b></li>
+    <li><div>كراميل ميكاتو<span lang="en">Caramel Macchiato</span></div><b>90</b></b></li>
+    <li><div>فلات وايت<span lang="en">Flat White</span></div><b>110</b></li>
+    <li><div> موكا(وايت/دارك)<span lang="en"> Mocha(white/dARK)</span></div><b>95</b></li>
+    <li><div>موكا نوتيلا<span lang="en">Nutella Mocha</span></div><b>105</b></li>
+    <li><div>أمريكانو<span lang="en">Americano</span></div><b>90</b></li>
+    <li><div>أمريكان كوفي<span lang="en">American Coffee</span></div><b>90</b></li>
+    <li><div>هامر هيد<span lang="en">Hammerhead</span></div><b>125</b></li>
   </ul>
   <!-- أصناف السعرين -->
   <ul class="two">
     <li class="head"><div></div><b>سنجل<span lang="en">Single</span></b><b>دوبل<span lang="en">Double</span></b></li>
-    <li><div>قهوة فرنساوي<span lang="en">French Coffee</span></div><b>60</b><b>70</b></li>
+        <li><div>قهوة أورا<span lang="en">Aura Coffee</span></div><b>55</b><b>70</b></li>
+           <li><div>قهوة سبيشيال<span lang="en">Special Coffee</span></div><b>45</b><b>60</b></li>
+            <li><div>قهوة فرنساوي<span lang="en">French Coffee</span></div><b>60</b><b>70</b></li>
     <li><div>قهوة بندق<span lang="en">Hazelnut Coffee</span></div><b>65</b><b>75</b></li>
     <li><div>قهوة نوتيلا<span lang="en">Nutella Coffee</span></div><b>70</b><b>80</b></li>
     <li><div>قهوة تورينو<span lang="en">Torino Coffee</span></div><b>60</b><b>70</b></li>
     <li><div>قهوة جريك<span lang="en">Greek Coffee</span></div><b>60</b><b>70</b></li>
+        <li><div>قهوة (كولومبي، هندي، يمني، برازيلي، حبشي، نيكاراجوا)<span lang="en">Coffee (Colombian, Indian, Yemeni, Brazilian, Ethiopian, Nicaraguan)</span></div><b>65</b><b>80</b></li>
+  </ul>
+  </div>
   </ul>
   </div>
 </section>
+
 
 <!-- ========== الإسبريسو ========== -->
 <section id="s2">
@@ -133,36 +163,10 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
     <li class="head"><div></div><b>سنجل<span lang="en">Single</span></b><b>دوبل<span lang="en">Double</span></b></li>
     <li><div>إسبريسو<span lang="en">Espresso</span></div><b>55</b><b>70</b></li>
     <li><div>ميكاتو<span lang="en">Macchiato</span></div><b>65</b><b>80</b></li>
-    <li><div>إسبريسو أفوجادو<span lang="en">Affogato</span></div><b>80</b><b>95</b></li>
-    <li><div>إسبريسو ترستينر<span lang="en">Espresso Tristiner</span></div><b>80</b><b>95</b></li>
-    <li><div>إسبريسو رومانو<span lang="en">Espresso Romano</span></div><b>80</b><b>95</b></li>
-  </ul>
-  </div>
-</section>
-
-<!-- ========== القهوة الساخنة ========== -->
-<section id="s3">
-  <h2>القهوة الساخنة<span lang="en">Hot Coffee</span></h2>
-  <img class="photo" src="images/hot.jpg" alt="">
-  <div class="list">
-  <ul>
-    <li><div>لاتيه<span lang="en">Latte</span></div><b>90</b></li>
-    <li><div>كابتشينو<span lang="en">Cappuccino</span></div><b>100</b></li>
-    <li><div>كورتادو<span lang="en">Cortado</span></div><b>85</b></li>
-    <li><div>فلات وايت<span lang="en">Flat White</span></div><b>110</b></li>
-    <li><div>وايت موكا<span lang="en">White Mocha</span></div><b>95</b></li>
-    <li><div>دارك موكا<span lang="en">Dark Mocha</span></div><b>95</b></li>
-    <li><div>موكا نوتيلا<span lang="en">Nutella Mocha</span></div><b>105</b></li>
-    <li><div>أمريكانو<span lang="en">Americano</span></div><b>90</b></li>
-    <li><div>أمريكان كوفي<span lang="en">American Coffee</span></div><b>90</b></li>
-    <li><div>هامر هيد<span lang="en">Hammerhead</span></div><b>125</b></li>
-  </ul>
-  <!-- أصناف السعرين -->
-  <ul class="two">
-    <li class="head"><div></div><b>سنجل<span lang="en">Single</span></b><b>دوبل<span lang="en">Double</span></b></li>
-    <li><div>سبانيش لاتيه<span lang="en">Spanish Latte</span></div><b>90</b><b>105</b></li>
-    <li><div>سولتد كراميل لاتيه<span lang="en">Salted Caramel Latte</span></div><b>90</b><b>105</b></li>
-    <li><div>كراميل ميكاتو<span lang="en">Caramel Macchiato</span></div><b>90</b><b>105</b></li>
+    <li><div>إسبريسو أفوجادو<span lang="en">Espresso Affogato</span></div><b>80</b><b>95</b></li>
+    <li><div>إسبريسو ترستينو<span lang="en">Espresso Tristino</span></div><b>65</b><b>80</b></li>
+    <li><div>إسبريسو رومانو<span lang="en">Espresso Romano</span></div><b>70</b><b>85</b></li>
+        <li><div>اسبريسو كومبانا<span lang="en">Espresso Compana</span></div><b>80</b><b>95</b></li>
   </ul>
   </div>
 </section>
@@ -173,10 +177,12 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
   <img class="photo" src="images/hot chocolate.jpeg" alt="">
   <div class="list">
   <ul>
-    <li><div>سحلب كلاسيك<span lang="en">Classic Sahlab</span></div><b>65</b></li>
+    <li><div>سحلب كلاسيك<span lang="en">Classic Sahlab</span></div><b>59</b></li>
     <li><div>سحلب نوتيلا<span lang="en">Nutella Sahlab</span></div><b>80</b></li>
-    <li><div>سحلب فواكه ومكسرات<span lang="en">Fruit & Nut Sahlab</span></div><b>90</b></li>
+    <li><div>سحلب فواكه<span lang="en">Fruit sahlab</span></div><b>77</b></li>
+   <li><div>سحلب مكسرات<span lang="en">nuts sahlab</span></div><b>77</b></li>
     <li><div>هوت شوكليت<span lang="en">Hot Chocolate</span></div><b>75</b></li>
+        <li><div>هوت وايت شوكليت<span lang="en">Hot white Chocolate</span></div><b>75</b></li>
     <li><div>هوت شوكليت نوتيلا<span lang="en">Nutella Hot Chocolate</span></div><b>95</b></li>
     <li><div>هوت شوكليت مارشميلو<span lang="en">Marshmallow Hot Chocolate</span></div><b>95</b></li>
     <li><div>هوت شوكليت إسبريسو<span lang="en">Espresso Hot Chocolate</span></div><b>90</b></li>
@@ -190,7 +196,6 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
   <h2>القهوة المثلجة<span lang="en">Iced Coffee</span></h2>
   <div class="photos">
     <img class="photo" src="images/iced.jpg" alt="">
-    <img class="photo" src="images/matcha.jpg" alt="">
   </div>
   <div class="list">
   <ul>
@@ -198,6 +203,7 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
     <li><div>آيس موكا<span lang="en">Iced Mocha</span></div><b>95</b></li>
     <li><div>آيس وايت موكا<span lang="en">Iced White Mocha</span></div><b>95</b></li>
     <li><div>آيس سبانيش لاتيه<span lang="en">Iced Spanish Latte</span></div><b>100</b></li>
+        <li><div>ايس لاتيه كريم بورليه<span lang="en">Iced Latte cream brulee</span></div><b>115</b></li>
     <li><div>آيس بيستاشيو لاتيه<span lang="en">Iced Pistachio Latte</span></div><b>110</b></li>
     <li><div>آيس سولتد كراميل<span lang="en">Iced Salted Caramel</span></div><b>105</b></li>
     <li><div>آيس كراميل ميكاتو<span lang="en">Iced Caramel Macchiato</span></div><b>105</b></li>
@@ -246,7 +252,7 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
           <img class="photo" src="images/mango smothie.jpeg" alt="">
   <div class="list">
   <ul>
-    <li><div>مانجو<span lang="en">Mango</span></div><b>85</b></li>
+    <li><div>مانجو<span lang="en">Mango</span></div><b>78</b></li>
     <li><div>فراولة<span lang="en">Strawberry</span></div><b>70</b></li>
     <li><div>بطيخ<span lang="en">Watermelon</span></div><b>70</b></li>
     <li><div>رمان<span lang="en">Pomegranate</span></div><b>70</b></li>
@@ -296,9 +302,9 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
   </div>
 </section>
 
-<!-- ========== الميلك شيك والغازية ========== -->
+<!-- ========== الميلك تشيك========== -->
 <section id="s9">
-  <h2>الميلك شيك والمياه الغازية<span lang="en">Milkshake & Soft Drinks</span></h2>
+  <h2>الميلك تشيك<span lang="en">Milkshake</span></h2>
   <img class="photo" src="images/milk.jpeg" alt="">
   <div class="list">
   <ul>
@@ -311,35 +317,63 @@ AURA - Good coffee, Good energy and Your daily escape..</p>
     <li><div>ميلك شيك فراولة<span lang="en">Strawberry Milkshake</span></div><b>100</b></li>
     <li><div>ميلك شيك نوتيلا<span lang="en">Nutella Milkshake</span></div><b>105</b></li>
     <li><div>ميلك شيك مالتيزرز<span lang="en">Maltesers Milkshake</span></div><b>110</b></li>
-    <li><div>بيبسي دايت<span lang="en">Diet Pepsi</span></div><b>45</b></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ========== المياه الغازية ========== -->
+<section id="s9">
+  <h2>المياه الغازية<span lang="en">Soft Drinks</span></h2>
+  <div class="list">
+  <ul>
+     <li><div>بيبسي/بيبسي دايت<span lang="en">Pepsi/pepsi diet</span></div><b>45</b></li>
+     <li><div>كوكاكولا/كوكاكولا زيرو<span lang="en">Coke/zero coke</span></div><b>45</b></li>
     <li><div>سفن أب<span lang="en">7Up</span></div><b>45</b></li>
-    <li><div>كوكاكولا زيرو<span lang="en">Coke Zero</span></div><b>45</b></li>
     <li><div>شويبس<span lang="en">Schweppes</span></div><b>45</b></li>
+    <li><div>بيريل<span lang="en">Beril</span></div><b>50</b></li>
     <li><div>ريد بول<span lang="en">Red Bull</span></div><b>95</b></li>
+    <li><div>ريد بول مستورد<span lang="en">Red Bull </span></div><b>170</b></li>
     <li><div>مياه صغيرة<span lang="en">Small Water</span></div><b>15</b></li>
   </ul>
   </div>
 </section>
 
-<!-- ========== الحلويات ========== -->
+<!-- ========== الحلويات و المخبوزات========== -->
 <section id="s10">
-  <h2>الحلويات<span lang="en">Desserts</span></h2>
+  <h2>الحلويات و المخبوزات<span lang="en">Desserts & Bakeries</span></h2>
   <img class="photo" src="images/desserts.jpg" alt="">
   <div class="list">
   <ul>
     <li><div>كوكيز<span lang="en">Cookies</span></div><b>90</b></li>
     <li><div>براونيز<span lang="en">Brownies</span></div><b>70</b></li>
     <li><div>مولتن<span lang="en">Molten Cake</span></div><b>65</b></li>
+    <li><div>كرواسون بيف بيكن<span lang="en">Beef bacon croissant</span></div><b>85</b></li>
+    <li><div>كرواسون ميكس تشيز<span lang="en">Mix cheese croissant</span></div><b>80</b></li>
   </ul>
   </div>
+</section>    
+
+<!-- ========== الاضافات========== -->
+<section id="s1">
+    <h2>الاضافات<span lang="en">extra</span></h2>
+  <div class="list">
+  <ul>
+    <li><div>لبن<span lang="en">milk</span></div><b>20</b></li>
+    <li><div>اكسترا صوص(نوتيلا/كيندر/لوتس/وايت شوكليت/بيستاشيو)<span lang="en">Extra souce(Nutella/kinder/lotus/white chocolate/pistachio)</span></div><b>30</b></li>
+        <li><div>فليفر(فانيليا/كراميل/بندق/سولتد كراميل)<span lang="en">Flavore(vanilla/cramel/hazelnut/salted cramel)</span></div><b>25</b></li>
+    <li><div>مكسرات<span lang="en">nuts</span></div><b>25</b></li>
+        <li><div>مارشميلو<span lang="en">marshmello</span></div><b>25</b></li>
+  </ul>
 </section>
+
+
 </main>
 <div style="text-align:center;padding:40px 16px;line-height:2">
   <h2 style="color:#d8a752">تابعنا وزورنا <span lang="en">Visit Us</span></h2>
-  <p>مواعيدنا: يوميا من 8 صباحا حتي 12 صباحا</p>
+  <p>مواعيدنا: يوميا من 8 صباحا حتي 1 صباحا</p>
   <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
     <a href="https://instagram.com/aura_cafe.alex" style="color:#d8a752;border:1px solid #d8a752;border-radius:30px;padding:6px 18px;text-decoration:none">Instagram</a>
-    <a href="https://wa.me/201200876026" style="color:#d8a752;border:1px solid #d8a752;border-radius:30px;padding:6px 18px;text-decoration:none">WhatsApp</a>
+    <a href="https://wa.me/201070279567" style="color:#d8a752;border:1px solid #d8a752;border-radius:30px;padding:6px 18px;text-decoration:none">WhatsApp</a>
   </p>
 </div>
 <footer>
